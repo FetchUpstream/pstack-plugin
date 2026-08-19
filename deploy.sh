@@ -6,6 +6,7 @@ output_dir="$script_dir/dist"
 archive="$output_dir/pstack-plugin.zip"
 
 mkdir -p "$output_dir"
+rm -fr "$output_dir/*"
 rm -f "$archive"
 
 (
