@@ -1,0 +1,6 @@
+{
+  "name": "pstack-plugin",
+  "version": "0.1.0",
+  "description": "An unofficial ChatGPT port of pstack workflows, created by Lauren Tan",
+  "skills": "./skills/"
+}
