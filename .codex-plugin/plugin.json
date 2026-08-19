@@ -1,6 +1,26 @@
 {
   "name": "pstack-plugin",
   "version": "0.1.0",
-  "description": "An unofficial ChatGPT port of pstack workflows, created by Lauren Tan",
-  "skills": "./skills/"
+  "description": "An unofficial ChatGPT port of pstack workflows.",
+  "author": {
+    "name": "FetchUpstream"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "workflow",
+    "engineering",
+    "writing",
+    "unslop"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "pstack",
+    "shortDescription": "Engineering agent workflows",
+    "longDescription": "An unofficial ChatGPT port of pstack, providing rigorous reusable workflows for engineering, reasoning, review, and writing.",
+    "developerName": "FetchUpstream",
+    "category": "Developer Tools",
+    "composerIcon": "./assets/pstack.svg",
+    "logo": "./assets/pstack.svg"
+  }
 }
