@@ -42,9 +42,9 @@ Skip concepts they clearly understand. Spend time on the part their question is 
 
 If the explanation depends on a codebase, PR, issue, file, or other technical artifact, inspect the available source before teaching it.
 
-Use the `how` skill to understand what the system does and how the parts fit together.
+For a subsystem walkthrough, use `how` for behavior and `why` for the decisions behind it. Investigate the two in parallel when the available tools support independent lookups.
 
-Use the `why` skill when the explanation depends on design history, intent, constraints, or tradeoffs.
+For a focused change, use `how` to trace what the code does or `why` to find the decision behind it, according to the user's question.
 
 Do not invent a simple story to make the explanation easier.
 

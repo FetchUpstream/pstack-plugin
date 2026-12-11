@@ -146,6 +146,8 @@ A new bug may have appeared.
 
 Someone else may have changed the same code.
 
+Look for recurring symptoms in user reports and check whether a shipped fix resolved them.
+
 Use the `why` skill when the shared record needs deeper historical investigation.
 
 ## Distinguish history from current state

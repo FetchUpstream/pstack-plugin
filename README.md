@@ -10,33 +10,39 @@ This is not a complete port of pstack.
 
 ## What is included
 
-The repository contains three kinds of skills.
+The upstream snapshot for this port is [pstack 0.15.51](https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack).
 
 ### Direct from pstack
 
 These skills work well in ChatGPT without changing how they behave, so they are kept as close to the upstream versions as possible.
 
-Current examples include:
-
 - `unslop`
 - `bro`
+- `in-your-own-words`
+- `sharpen`
 - `technical-writing`
 - `typescript-best-practices`
+- `principle-attack-the-premise`
 - `principle-boundary-discipline`
-- `principle-build-the-lever`
 - `principle-encode-lessons-in-structure`
 - `principle-exhaust-the-design-space`
 - `principle-experience-first`
+- `principle-explain-the-number`
 - `principle-fix-root-causes`
 - `principle-foundational-thinking`
+- `principle-laziness-protocol`
 - `principle-make-operations-idempotent`
 - `principle-migrate-callers-then-delete-legacy-apis`
 - `principle-minimize-reader-load`
 - `principle-model-the-domain`
+- `principle-never-block-on-the-human`
+- `principle-outcome-oriented-execution`
 - `principle-prove-it-works`
 - `principle-redesign-from-first-principles`
 - `principle-separate-before-serializing-shared-state`
+- `principle-sequence-verifiable-units`
 - `principle-subtract-before-you-add`
+- `principle-test-behavior-not-implementation`
 - `principle-type-system-discipline`
 
 ### Adapted for ChatGPT Web
@@ -45,14 +51,20 @@ Some pstack skills are useful in ChatGPT, but their upstream implementations ass
 
 These versions keep the purpose of the original skill and rewrite the workflow around what ChatGPT can actually access.
 
-Current adaptations include:
-
 - `how` for tracing and explaining how a codebase or subsystem works
 - `why` for investigating design history and the evidence behind a decision
 - `teach` for explaining technical systems in a way that builds a useful mental model
 - `architect` for designing types, ownership, interfaces, and module boundaries before implementation
 - `blast-radius` for finding what a code change could break outside the diff
 - `recall` for rebuilding working context from previous conversations and connected project sources
+- `benchmark-checklist` for reviewing performance measurements and identifying missing evidence
+- `ketchup` for catching up on what changed in the current conversation
+- `no-comments` for reviewing code comments and lint or type-check suppressions
+- `no-prose` for auditing agent instructions and verifying any checks that replace them
+- `reframe` for finding established terminology and rewriting a project description
+- `show-me-your-work` for recording decisions and evidence during longer tasks
+- `principle-build-the-lever` for producing a repeatable script or check
+- `principle-guard-the-context-window` for limiting large reads and preserving evidence pointers
 
 For example, the upstream `blast-radius` skill can ask an agent to write and run a test locally. The ChatGPT Web version does not pretend it can do that when execution is unavailable. It traces the available evidence, states what is proven, and marks runtime claims as unproven when they still need a test.
 
